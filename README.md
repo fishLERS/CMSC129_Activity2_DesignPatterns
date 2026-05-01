@@ -82,6 +82,7 @@ CLASS MazeFactory:
         maze.assignGuide(userB)
         maze.layout = generateRandomLayout()
         RETURN maze
+maze = MazeFactory.generateMatchMaze(userA, userB)
 ```
 
 ---
